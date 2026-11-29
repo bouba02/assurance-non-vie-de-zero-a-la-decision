@@ -34,6 +34,20 @@
 | Le résultat net baisse | 1 039 M FCFA (−37 %) |
 | La cause : **une seule branche**, la Santé | Ratio combiné de 123 % |
 
+### Le signal était déjà visible un an avant
+
+En remontant dans le rapport, la dérive de la Santé apparaît bien avant que le résultat net ne s'effondre :
+
+| Branche Santé | Sinistres / primes (cible 75 %) | Lecture |
+|---|---|---|
+| Exercice 2024 | 72,1 % | Sous la cible : « aucune décision urgente » |
+| Exercice 2025 | 77 % (ratio combiné 102 %) | **Au-dessus de la cible, alors que le résultat net ne baisse que de 3 %** : la page Synthèse l'affiche en « À surveiller » |
+| 2026, à fin octobre | 98 % (ratio combiné 123 %) | Le résultat net chute de 37 % |
+
+Avec un suivi mensuel, l'alerte tombe fin 2025, quand il reste le temps d'agir sur les tarifs et la souscription. Sans lui, on la découvre en 2026, quand la perte est faite : **anticiper au lieu de subir**.
+
+Le rapport ne se contente pas de signaler : sa colonne « À décider » propose l'action. Exemple sur 2025 : *revoir le tarif et les conditions de souscription de la Santé au prochain renouvellement*, et *suspendre les nouvelles affaires d'un courtier tant que ses 293 M FCFA d'arriérés ne sont pas reversés*.
+
 ### Ce que ça veut dire en FCFA et en points
 
 | Indicateur | Cible fixée au cadrage | Constat |
