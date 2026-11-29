@@ -69,39 +69,63 @@ Sans le rapport, ces trois messages se noient dans des dizaines de tableaux.
 Chaque page pose sa question en titre, la réponse tient dans la phrase en gras juste dessous.
 
 **Synthèse : « Que faut-il retenir et décider ce mois-ci ? »**
-![Page Synthèse](images/01-synthese.png)
+![Page Synthèse](images/synthese.png)
 
 **La page « Aide ? » explique comment lire chaque page**
-![Page Synthèse avec l'aide](images/02-synthese-aide.png)
+![Page Synthèse avec l'aide](images/synthese-aide.png)
 
 **Sinistralité : « Quelle branche coûte trop cher ? »**
-![Page Sinistralité](images/03-sinistralite.png)
+![Page Sinistralité](images/sinistralite.png)
 
 **Encaissements : « Qui doit encore nous reverser des primes ? »**
-![Page Encaissements](images/04-encaissements.png)
+![Page Encaissements](images/encaissements.png)
 
 **Contrôles : « Les chiffres sont-ils justes ? »**
-![Page Contrôles](images/05-controles.png)
+![Page Contrôles](images/controles.png)
 
-Le rapport complet (11 pages) est disponible en [PDF](docs/Rapport-Assurance.pdf).
+📖 **[Le guide des 11 pages](Documentation/Guide-des-pages.md)** documente chaque page : sa question, sa réponse, comment la lire et la décision qu'elle permet de prendre.
+📄 Le rapport complet est aussi disponible en [PDF](docs/Rapport-Assurance.pdf).
 
-## Pourquoi ces chiffres sont fiables
+## Les indicateurs essentiels
 
-| Source | Ce qu'elle apporte |
-|---|---|
-| Primes émises | La production, par branche et par intermédiaire |
-| Sinistres | Les déclarations et leur coût |
-| Règlements | Les encaissements et paiements réellement effectués |
-| Référentiel des intermédiaires | Agents et courtiers : qui relancer |
-| Grand livre comptable | Frais, provisions et placements : résultat et ratio combiné |
+Neuf indicateurs suffisent pour piloter. Chacun a une définition, une cible et une raison d'être.
 
-Ces sources sont rapprochées entre elles. Une direction décide quand elle est sûre de ce qu'elle lit.
+| Indicateur | En clair | Cible | Pourquoi il compte |
+|---|---|---|---|
+| **Primes émises** | Le chiffre d'affaires commercial de la période | : | Mesure la production |
+| **Primes acquises** | La part des primes qui couvre la période écoulée | : | Base de tous les ratios |
+| **S/P (sinistres / primes)** | Combien de sinistres pour 100 F de primes | 60 % (Auto, Incendie, Transport) ; 75 % (Santé) | Dit si le tarif couvre le risque |
+| **Taux de frais** | Le coût de distribution et de gestion | : | Mesure l'efficacité du réseau |
+| **Ratio combiné** | Le coût total d'un contrat : sinistres + frais + réassurance | **< 95 %** | **L'indicateur n° 1 : au-delà de 100 %, on perd de l'argent** |
+| **Résultat technique** | Ce que gagne le métier d'assureur, hors placements | > 0 | Rentabilité réelle des contrats |
+| **Primes arriérées > 90 jours** | Primes émises non reversées depuis plus de 3 mois | < 10 % des primes émises | Risque de trésorerie et de contrôle réglementaire |
+| **Couverture des engagements** | Les placements couvrent-ils ce que la compagnie doit aux assurés ? | > 110 % | Solidité financière |
+| **Délai de règlement** | Temps moyen entre la déclaration et le paiement d'un sinistre | : | Qualité de service et maîtrise des provisions |
+
+Les définitions complètes, avec formules, seuils de couleur et pages concernées, se trouvent dans [le document métier, données et indicateurs](Documentation/03-Metier-donnees-KPI.md).
+
+## Les sources de données
+
+Cinq sources, de janvier 2024 à octobre 2026, que l'on retrouve dans toute compagnie d'assurance non-vie :
+
+| Source | Provenance | Volume | Ce qu'elle apporte | Point de vigilance |
+|---|---|---|---|---|
+| **Primes émises** | Logiciel technique d'assurance | environ 37 500 polices | Production par branche et par intermédiaire, primes encaissées ou non | Doublons de polices lors des renouvellements |
+| **Sinistres** | Logiciel technique d'assurance | environ 43 000 dossiers | Déclarations et coût estimé | Sinistres sans date de déclaration |
+| **Règlements** | Logiciel technique d'assurance | environ 48 000 règlements | Paiements effectivement réalisés, délais | Rattachement correct au sinistre |
+| **Référentiel des intermédiaires** | Direction commerciale | 14 intermédiaires | Canal et délai de reversement contractuel : qui relancer | Codes différents entre logiciel et comptabilité (table de correspondance) |
+| **Grand livre comptable** | ERP comptable, plan CIMA | environ 37 700 écritures | Frais, provisions, placements, résultat net | Doit être équilibré au débit et au crédit |
+
+**La logique :** le logiciel technique dit *ce qui s'est passé* (contrats, sinistres, règlements) ; la comptabilité dit *ce que ça coûte*. Le rapport n'est fiable que parce que les deux sont **rapprochés** : primes et sinistres techniques contre comptabilité, équilibre du grand livre, comptes non classés. Un écart doit être nul ou expliqué avant toute diffusion (page « Contrôles »).
+
+Le détail des champs de chaque source est dans [le dictionnaire des données](Documentation/03-Metier-donnees-KPI.md#3-les-sources-et-le-dictionnaire-des-données).
 
 ## Comment j'y arrive : une démarche reproductible
 
 Comprendre le métier → cadrer avec la direction → maîtriser la chaîne de données → réaliser → présenter → rendre les équipes autonomes.
 Chaque étape est documentée, pour que d'autres puissent en tirer profit :
 
+- 📖 [Guide des 11 pages du rapport](Documentation/Guide-des-pages.md)
 - 📋 [Guide de conduite de la réunion de cadrage](Documentation/01-Guide-cadrage.md)
 - 📝 [Note de cadrage](Documentation/02-Note-cadrage.md)
 - 🧭 [Le métier, les données et les indicateurs clés](Documentation/03-Metier-donnees-KPI.md)
