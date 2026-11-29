@@ -64,6 +64,27 @@ Le rapport ne se contente pas de signaler : sa colonne « À décider » propose
 
 Sans le rapport, ces trois messages se noient dans des dizaines de tableaux.
 
+## Le rapport en images
+
+Chaque page pose sa question en titre, la réponse tient dans la phrase en gras juste dessous.
+
+**Synthèse : « Que faut-il retenir et décider ce mois-ci ? »**
+![Page Synthèse](images/01-synthese.png)
+
+**La page « Aide ? » explique comment lire chaque page**
+![Page Synthèse avec l'aide](images/02-synthese-aide.png)
+
+**Sinistralité : « Quelle branche coûte trop cher ? »**
+![Page Sinistralité](images/03-sinistralite.png)
+
+**Encaissements : « Qui doit encore nous reverser des primes ? »**
+![Page Encaissements](images/04-encaissements.png)
+
+**Contrôles : « Les chiffres sont-ils justes ? »**
+![Page Contrôles](images/05-controles.png)
+
+Le rapport complet (11 pages) est disponible en [PDF](docs/Rapport-Assurance.pdf).
+
 ## Pourquoi ces chiffres sont fiables
 
 | Source | Ce qu'elle apporte |
